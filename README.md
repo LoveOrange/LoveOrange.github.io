@@ -55,3 +55,7 @@ Make sure also to specify Hugo version in the environment variable `HUGO_VERSION
 
 ![Environment variable](https://user-images.githubusercontent.com/5889006/156917212-afb7c70d-ab85-480f-8288-b15781a462c0.png)
 </details>
+
+## Analytics
+
+The project override `layouts/_partials/plugin/analytics.html` loads `static/js/linsama-analytics.js` only in production. GA4 `G-9Y73ECF3MX` is shared with linsama.com, with linker configuration for both domains and `site_section=blog`. The theme is not modified. Localhost and `?noanalytics` do not load Google. Do not additionally enable a second Google tag in the theme. The existing GitHub Pages workflow publishes after an authorized push.

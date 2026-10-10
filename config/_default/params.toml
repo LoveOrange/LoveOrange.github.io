@@ -39,3 +39,7 @@ customCSS = ["css/custom.scss"]
   cursorSpeed = 1000
   cursorChar = "|"
   duration = -1
+
+# Shared GA4 stream with linsama.com; loaded by the project analytics partial.
+[analytics]
+  enable = true

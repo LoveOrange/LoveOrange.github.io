@@ -1,0 +1,3 @@
+{{- if and hugo.IsProduction .Site.Params.analytics.enable -}}
+  <script src="{{ "js/linsama-analytics.js" | relURL }}" defer></script>
+{{- end -}}
